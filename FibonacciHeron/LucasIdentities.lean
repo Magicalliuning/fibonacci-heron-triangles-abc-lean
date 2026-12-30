@@ -1,6 +1,8 @@
-import FibonacciHeron.Upstream
-import Mathlib.Data.Nat.Fib.Basic
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import FibonacciHeron.Upstream
+public import Mathlib.Data.Nat.Fib.Basic
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Fibonacci–Lucas Identities, Growth Bounds, and Lemma 1 (`n/3`) (`C10B`)
@@ -16,6 +18,9 @@ Bérczes–Hajdu–Luca–Pink–Szalay (`arXiv:2612.04719v1`):
 5. `lemma_n_over_3`: any isosceles Fibonacci Heron triangle `(F_m, F_n, F_n)` with `m < n`
    satisfies `2 * m ≥ n + 5` (i.e. `m ≥ (n + 5) / 2`) and `2 ∣ Nat.fib m`.
 -/
+
+
+@[expose] public section
 
 namespace FibonacciHeron
 
@@ -346,3 +351,4 @@ theorem lemma_n_over_3 {m n : ℕ} (hH : IsIsoscelesFibonacciHeron m n) :
     omega
 
 end FibonacciHeron
+end

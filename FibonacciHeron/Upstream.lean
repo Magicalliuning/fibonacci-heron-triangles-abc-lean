@@ -1,7 +1,9 @@
-import Mathlib.RingTheory.Radical.Basic
-import Mathlib.RingTheory.Radical.NatInt
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Fib.Basic
+module
+
+public import Mathlib.RingTheory.Radical.Basic
+public import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Fib.Basic
 
 /-!
 # Upstream Signatures for `arXiv:2612.04719v1` (`C10B`)
@@ -16,6 +18,9 @@ Also defines Heron triangles and Fibonacci Heron triangles following
 Attila Bérczes, Lajos Hajdu, Florian Luca, István Pink, and László Szalay,
 *On Fibonacci triangles* (`arXiv:2612.04719v1`).
 -/
+
+
+@[expose] public section
 
 set_option linter.unusedVariables false
 
@@ -78,3 +83,4 @@ theorem harborth_kemnitz_5_5_8 :
   decide
 
 end FibonacciHeron
+end

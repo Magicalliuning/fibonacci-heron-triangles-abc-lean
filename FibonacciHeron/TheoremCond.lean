@@ -1,6 +1,8 @@
-import FibonacciHeron.LucasIdentities
-import Mathlib.NumberTheory.PythagoreanTriples
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import FibonacciHeron.LucasIdentities
+public import Mathlib.NumberTheory.PythagoreanTriples
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Proof of Theorem 1 (`T_cond`, `arXiv:2612.04719v1`) via the `abc` Conjecture
@@ -16,6 +18,9 @@ Also packages the combined finiteness theorem (`finite_all_isosceles_fibonacci_h
 combining our fully proved `Theorem 1 (T_cond)` with the paper's unconditional `Theorem 2 (T_uncond)`
 (`k ≥ 0.15 n`).
 -/
+
+
+public section
 
 namespace FibonacciHeron
 
@@ -463,3 +468,4 @@ theorem finite_all_isosceles_fibonacci_heron
   · exact Or.inr ⟨hH, by omega⟩
 
 end FibonacciHeron
+end

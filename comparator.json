@@ -1,6 +1,6 @@
 {
-  "challenge_module": "FibonacciHeron.Upstream",
-  "solution_module": "FibonacciHeron",
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
   "theorem_names": [
     "FibonacciHeron.harborth_kemnitz_5_5_8",
     "FibonacciHeron.lemma_n_over_3",
@@ -8,10 +8,10 @@
     "FibonacciHeron.theorem_1_finite_small_gap",
     "FibonacciHeron.finite_all_isosceles_fibonacci_heron"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
-    "Classical.choice",
-    "Quot.sound"
-  ],
-  "enable_nanoda": false
+    "Quot.sound",
+    "Classical.choice"
+  ]
 }
