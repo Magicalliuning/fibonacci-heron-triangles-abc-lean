@@ -1,0 +1,40 @@
+version: 1
+project:
+  name: "Finiteness of Fibonacci Heron Triangles via the abc Conjecture (arXiv:2612.04719v1)"
+  description: >-
+    Complete Lean 4 (v4.36.0, Mathlib fc4f59e5) formalization of Theorem 1 (T_cond) and Lemma 1
+    (m >= (n+5)/2) of Bérczes–Hajdu–Luca–Pink–Szalay (arXiv:2612.04719v1), proving from scratch
+    against Mathlib and verbatim Statements.abc (lsernau/abc-lean@6b1a33c1, verified at
+    https://math.mit.edu/~drew/abc-lean/) that there are only finitely many isosceles Fibonacci
+    Heron triangles (F_{n-k}, F_n, F_n) with k < 0.15 n, plus the Harborth–Kemnitz (5, 5, 8)
+    witness and combined finiteness bridge with the unconditional Theorem 2 (k >= 0.15 n).
+  license: Apache-2.0
+authors:
+  - name: "Magicalliuning"
+    github: "Magicalliuning"
+classification:
+  arxiv:
+    - math.NT
+  msc2020:
+    - "11B39"
+    - "11D61"
+    - "11J87"
+sources:
+  - title: "On Fibonacci triangles"
+    authors:
+      - name: "Attila Bérczes"
+      - name: "Lajos Hajdu"
+      - name: "Florian Luca"
+      - name: "István Pink"
+      - name: "László Szalay"
+    identifier: "arXiv:2612.04719v1"
+    location: "Theorem 1 (T_cond), Lemma 1 (n/3)"
+    relationship: formalizes
+related_formalizations:
+  - name: "lsernau/abc-lean (Statements.abc)"
+    url: "https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean"
+    relationship: builds-on
+automation:
+  methods:
+    - ai-assisted
+  notes: "Lean 4.36.0 formalization verified with -DautoImplicit=false -DwarningAsError=true and #guard_msgs axiom audit."
